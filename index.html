@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimeTraveler - Your Digital Timeline</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f1f1f1;
+        }
+
+        .navbar {
+            background-color: #1d3557;
+        }
+
+        .navbar-nav .nav-link {
+            color: #f1f1f1 !important;
+            font-weight: 600;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #a8dadc !important;
+        }
+
+        .navbar-brand img {
+            width: 60px;
+            height: auto;
+        }
+
+        .hero-section {
+            background: linear-gradient(to right, #1d3557, #a8dadc);
+            color: white;
+            margin-top: 0%;
+            padding: 120px 0;
+            text-align: center;
+        }
+
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .hero-section p {
+            font-size: 1.2rem;
+            margin: 20px 0;
+            line-height: 1.6;
+        }
+
+        .btn-custom {
+            background-color: #ffffff;
+            color: #1d3557;
+            border: none;
+            padding: 12px 28px;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            transition: all 0.3s ease-in-out;
+            margin: 10px 15px;
+        }
+
+        .btn-custom:hover {
+            background-color: #a8dadc;
+            color: white;
+        }
+
+        .features-section {
+            padding: 80px 0;
+        }
+
+        .features-section h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .features-section .card {
+            border: none;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            background-color: #ffffff;
+        }
+
+        .features-section .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .features-section .card h5 {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .features-section .card p {
+            font-size: 1rem;
+            color: #666;
+        }
+
+        footer {
+            background-color: #007bff !important;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #a8dadc;
+        }
+
+        .footer-logo:hover {
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#"> TimeTraveler
+
+                <!-- <img src="/image/logo.png" alt="TimeTraveler Logo"> -->
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="timeline.html">Explore Timeline</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Add Event</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="signup.html">Signup</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <h1>Welcome to TimeTraveler</h1>
+        <p>Visualize your memories, milestones, and goals on a beautiful digital timeline.</p>
+        <a href="timeline.html" class="btn btn-custom">Explore Timeline</a>
+        <a href="login.html" class="btn btn-custom">Get Started</a>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features-section container">
+        <h2>Features</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card text-center p-4">
+                    <h5>Interactive Timeline</h5>
+                    <p>Add, view, and interact with events on a beautiful timeline.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center p-4">
+                    <h5>Search & Filter</h5>
+                    <p>Easily find events by date, category, or keywords.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center p-4">
+                    <h5>Personalized Experience</h5>
+                    <p>Sign up to create and manage your own timeline.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 TimeTraveler. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.4.4/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>
